@@ -1,3 +1,4 @@
+> This project is a branch tool of **[Print-Ready Tools: Turn Any Idea Into a Form-based Vector PDF Generator](https://printreadytool.com/)**. Visit [https://printreadytool.com/](https://printreadytool.com/) to explore more Form-based and Vector-based PDF Generators.
 # Growth Mindset Poster Maker
 
 Create a coordinated set of six print-ready growth mindset and positive affirmation posters in minutes—right from your browser, with no design software required. **Growth Mindset Poster Maker** lets you customize every headline, affirmation line, book spine, and mindset shift pair, choose which posters to include in your multi-page bundle, switch between four curated print themes, and download crisp 100% vector PDFs sized for US Letter or A4 frames.
